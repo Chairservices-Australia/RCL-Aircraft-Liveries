@@ -1,0 +1,9 @@
+{
+  "dependencies": [],
+  "content_type": "AIRCRAFT",
+  "title": "RCL Traffic Liveries",
+  "manufacturer": "JMSimulations",
+  "creator": "YourName",
+  "package_version": "0.1.0",
+  "minimum_game_version": "1.18.6"
+}
