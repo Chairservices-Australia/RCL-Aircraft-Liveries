@@ -12,13 +12,16 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 
 ### Planned Aircraft:
 - A320
-- A32N
+- A20N
 - A321
-- A31N
-- A388
+- A21N
+- A338
 - B738
 - B38M
 - C152
 - C172
+
+### Updating layout.json
+Talk to Josh. Ill explain it here eventually
 
 If you have any requests, please reach out to Josh for your request to be added to the project.

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?> 
 <ModelMatchRuleSet>
-	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A320" ModelName ="FSLTL_FAIB_A320_Recliner" />
-	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A20N" ModelName ="FSLTL_FAIB_A20N_Recliner" />
+	<ModelMatchRule CallsignPrefix="THY" TypeCode = "B77W" ModelName ="A320_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A20N" ModelName ="A320_RCL" />
 </ModelMatchRuleSet>
