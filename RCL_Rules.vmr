@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?> 
 <ModelMatchRuleSet>
 	<!-- Tester Line -->
-	<!-- <ModelMatchRule CallsignPrefix="QTR" TypeCode = "A35K" ModelName ="FSLTL_B738_RCL" /> -->
+	<!-- <ModelMatchRule CallsignPrefix="CTV" TypeCode = "A320" ModelName ="FSLTL_B38M_RCL" /> -->
 
 
 
@@ -9,4 +9,5 @@
 
 	<!-- Actual Entry Lines // Models are Correct-->
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B738" ModelName ="FSLTL_B738_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B38M" ModelName ="FSLTL_B38M_RCL" />
 </ModelMatchRuleSet>
