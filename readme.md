@@ -16,6 +16,7 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - A321
 - A21N
 - A338
+- A359
 - B738
 - B38M
 - C152

@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?> 
 <ModelMatchRuleSet>
-	<ModelMatchRule CallsignPrefix="THY" TypeCode = "B77W" ModelName ="A320_RCL" />
-	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A20N" ModelName ="A320_RCL" />
+	<!-- Tester Line -->
+	<!-- <ModelMatchRule CallsignPrefix="QTR" TypeCode = "A35K" ModelName ="FSLTL_B738_RCL" /> -->
+
+
+
+
+
+	<!-- Actual Entry Lines // Models are Correct-->
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B738" ModelName ="FSLTL_B738_RCL" />
 </ModelMatchRuleSet>
