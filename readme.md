@@ -15,7 +15,7 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - A20N VH-CS6
 - A321 VH-CS7
 - A21N VS-1CS
-- A338 VS-2CS
+- A332 VS-2CS
 - A359 VH-CS8
 - B738 VH-CS3
 - B38M VH-CS1
