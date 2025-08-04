@@ -1,15 +1,12 @@
 name: Send Discord Notification
 
 on:
-  pull_request_target:
-    branches:
-      - main
+  release:
     types:
-      - closed
+      - published
 
 jobs:
-  if_merged:
-    if: ${{ (github.event.pull_request.merged == true) && (contains(github.event.pull_request.labels.*.name, 'notify')) }}
+  send_notification:
     runs-on: ubuntu-latest
     steps:
       - name: Discord Notification
@@ -17,5 +14,4 @@ jobs:
           DISCORD_WEBHOOK: ${{ https://discord.com/api/webhooks/1401889070036291747/F7z5uREZ2SslwyClcHI497nYpQ3aA2J5OotzzzwE2LVCCvpOLV-IoGtClnm7M_L-0hHQ }}
         uses: Ilshidur/action-discord@master
         with:
-          args: "## {{ EVENT_PAYLOAD.pull_request.title }}\n{{ EVENT_PAYLOAD.pull_request.body }}"
-  
+          args: "## {{ github.release.name }}\n{{ github.release.body }}"
