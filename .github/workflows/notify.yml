@@ -2,8 +2,7 @@ name: Send Discord Notification
 
 on:
   release:
-    types:
-      - published
+    types: [published] # Triggers only when a release is published
 
 jobs:
   send_notification:
@@ -11,7 +10,7 @@ jobs:
     steps:
       - name: Discord Notification
         env:
-          DISCORD_WEBHOOK: ${{ https://discord.com/api/webhooks/1401889070036291747/F7z5uREZ2SslwyClcHI497nYpQ3aA2J5OotzzzwE2LVCCvpOLV-IoGtClnm7M_L-0hHQ }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         uses: Ilshidur/action-discord@master
         with:
           args: "## {{ github.release.name }}\n{{ github.release.body }}"
