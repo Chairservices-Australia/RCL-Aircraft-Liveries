@@ -9,8 +9,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Discord Notification
+        uses: Ilshidur/action-discord@master
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-        uses: Ilshidur/action-discord@master
         with:
-          args: "## {{ github.release.name }}\n{{ github.release.body }}"
+          args: |
+            ## ${{ github.event.release.name }}
+            ${{ github.event.release.body }}
