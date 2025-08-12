@@ -1,24 +1,22 @@
 Welcome to the official RCL Package File for MSFS 2020 & 2024!
 
 ## Installation Instructions
-- No version of the package is currently available
+- Extract the **rcl-liveries-V0.1a.7z** folder into your MSFS 2020 or MSFS 2024 Community Folder. Include the RCL_Rules.vmr in vPilot above the FSLTL Rules file.f
 
 ## Requirements:
-- Requires FSLTL: https://fslivetrafficliveries.com - These liveries are based of the FSLTL Model and are not independant.
-- ***NOTE:*** FSLTL Model Folder must be in the Simulator Community folder (same location as) 'rcl-aircraft-models' and called 'fsltl-traffic-base' for this package to work correctly. Having both rcl-aircraft-models and fsltl-traffic-base in any other config will cause this package to not function.
+- Nil presently.
 
 ### Current Aircraft:
-- NIL
+- B38M VH-CS1
+- A320 VH-CS2 (Covers A319, 321, 20N)
+- B738 VH-CS3 (Covers B737, 738)
 
 ### Planned Aircraft:
-- A320 VH-CS2
 - A20N VH-CS6
 - A321 VH-CS7
 - A21N VH-1CS
 - A332 VH-2CS
 - A359 VH-CS8
-- B738 VH-CS3
-- B38M VH-CS1
 - C152 VH-CS4
 - C172 VH-CS5
 - C208 VH-CS8
@@ -31,6 +29,6 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - E175 VH-8CS
 
 ### Updating layout.json
-Talk to Josh. Ill explain it here eventually
+Talk to Josh. Ill explain it here eventually... For now honestly it is a massive fuck around.
 
 If you have any requests, please reach out to Josh for your request to be added to the project.
