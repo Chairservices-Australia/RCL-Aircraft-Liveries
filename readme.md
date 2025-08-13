@@ -17,18 +17,17 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - A321 VH-CS7
 - A21N VH-1CS
 - A332 VH-2CS
+- A359 VH-3CS
 - C152 VH-CS4
 - C172 VH-CS5
 - C208 VH-CS8
 - SF34 VH-CS9
-- E190 VH-3CS
-- E195 VH-4CS
-- E19F VH-5CS
-- E95F VH-6CS
+- RJ1H VH-4CS
+- B463 VH-5CS
+- E190 VH-6CS
 - E170 VH-7CS
-- E175 VH-8CS
-- B77W VH-9CS
-- A388 VH-C1S
+- B77W VH-8CS
+- A388 VH-9CS
 
 ### Updating layout.json
 Talk to Josh. Ill explain it here eventually... For now honestly it is a massive fuck around.
