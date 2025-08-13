@@ -10,13 +10,13 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - B38M VH-CS1
 - A320 VH-CS2 (Covers A319, 321, 20N)
 - B738 VH-CS3 (Covers B737, 738)
+- A359 VH-CS8 (Covers A35K)
 
 ### Planned Aircraft:
 - A20N VH-CS6
 - A321 VH-CS7
 - A21N VH-1CS
 - A332 VH-2CS
-- A359 VH-CS8
 - C152 VH-CS4
 - C172 VH-CS5
 - C208 VH-CS8
@@ -27,6 +27,8 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - E95F VH-6CS
 - E170 VH-7CS
 - E175 VH-8CS
+- B77W VH-9CS
+- A388 VH-C1S
 
 ### Updating layout.json
 Talk to Josh. Ill explain it here eventually... For now honestly it is a massive fuck around.
