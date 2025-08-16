@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?> 
 <ModelMatchRuleSet>
 	<!-- Tester Line -->
-	<ModelMatchRule CallsignPrefix="NV" TypeCode = "C510" ModelName ="FSLTL_A359_RCL" />
+	<!-- <ModelMatchRule CallsignPrefix="UPS" TypeCode = "MD11" ModelName ="FSLTL_B77W_RCL" /> -->
 
 	<!-- Actual Entry Lines // Models are Correct-->
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A319" ModelName ="FSLTL_A320_RCL" />
@@ -14,6 +14,10 @@
 
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B737" ModelName ="FSLTL_B738_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B738" ModelName ="FSLTL_B738_RCL" />
-
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B38M" ModelName ="FSLTL_B38M_RCL" />
+
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B772" ModelName ="FSLTL_B77W_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B773" ModelName ="FSLTL_B77W_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B77W" ModelName ="FSLTL_B77W_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B77L" ModelName ="FSLTL_B77W_RCL" />
 </ModelMatchRuleSet>
