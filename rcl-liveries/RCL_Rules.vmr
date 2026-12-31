@@ -8,6 +8,7 @@
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A320" ModelName ="FSLTL_A320_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A321" ModelName ="FSLTL_A320_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A20N" ModelName ="FSLTL_A320_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A21N" ModelName ="FSLTL_A320_RCL" />
 
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A359" ModelName ="FSLTL_A359_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A35K" ModelName ="FSLTL_A359_RCL" />
@@ -22,6 +23,12 @@
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B77L" ModelName ="FSLTL_B77W_RCL" />
 
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A388" ModelName ="FSLTL_A388_RCL" />
+
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "BCS1" ModelName ="FSLTL_BCS3_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "BCS3" ModelName ="FSLTL_BCS3_RCL" />
+
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "DH8A" ModelName ="FSLTL_DH8D_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "DH8B" ModelName ="FSLTL_DH8D_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "DH8C" ModelName ="FSLTL_DH8D_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "DH8D" ModelName ="FSLTL_DH8D_RCL" />
 </ModelMatchRuleSet>

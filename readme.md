@@ -9,13 +9,13 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 
 ### Current Aircraft:
 - B38M VH-CS1
-- A320 VH-CS2 (Covers A319, 321, 20N)
+- A320 VH-CS2 (Covers A319, 321, 20N, 21N)
 - B738 VH-CS3 (Covers B737, 738)
 - A359 VH-CS8 (Covers A35K)
 - B77W VH-8CS (Covers B77L, 772, 773)
 - A388 VH-9CS
-- BCS3 VH-C8S
-- DH8D VH-C1S
+- BCS3 VH-C8S (Covers BCS1)
+- DH8D VH-C1S (Covers DH8A, DH8B, DH8C)
 
 ### Planned Aircraft:
 - A20N VH-CS6
