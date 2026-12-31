@@ -13,9 +13,15 @@
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A359" ModelName ="FSLTL_A359_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A35K" ModelName ="FSLTL_A359_RCL" />
 
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A332" ModelName ="FSLTL_A332_RCL" />
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "A333" ModelName ="FSLTL_A333_RCL" />
+
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B737" ModelName ="FSLTL_B738_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B738" ModelName ="FSLTL_B738_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B38M" ModelName ="FSLTL_B38M_RCL" />
+
+	<!-- ChairFreight 767-300F -->
+	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B763" ModelName ="FSLTL_B763F_RCL" />
 
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B772" ModelName ="FSLTL_B77W_RCL" />
 	<ModelMatchRule CallsignPrefix="RCL" TypeCode = "B773" ModelName ="FSLTL_B77W_RCL" />

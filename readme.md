@@ -8,13 +8,16 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 
 ## Requirements:
 - The sim
-- FSLTL Traffic Base, for the A388, BCS3 and DH8D
+- FSLTL Traffic Base, for the A332, A333, A388, B763, BCS3 and DH8D
 
 ### Current Aircraft:
 - B38M VH-CS1
 - A320 VH-CS2 (Covers A319, 321, 20N, 21N)
 - B738 VH-CS3 (Covers B737, 738)
-- A359 VH-CS8 (Covers A35K)
+- A332 VH-2CS
+- A333 VH-CC9
+- A359 VH-3CS (Covers A35K)
+- B763 VH-SS9 (ChairFreight 767-300F)
 - B77W VH-8CS (Covers B77L, 772, 773)
 - A388 VH-9CS
 - BCS3 VH-C8S (Covers BCS1)
@@ -24,8 +27,6 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - A20N VH-CS6
 - A321 VH-CS7
 - A21N VH-1CS
-- A332 VH-2CS
-- A359 VH-3CS
 - B463 VH-5CS
 - C152 VH-CS4
 - C172 VH-CS5
