@@ -4,17 +4,26 @@ on:
   release:
     types: [published] # Triggers only when a release is published
 
+permissions: {}
+
 jobs:
   send_notification:
     runs-on: ubuntu-latest
     steps:
       - name: Discord Notification
-        uses: Ilshidur/action-discord@master
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-        with:
-          args: |
-            # ${{ github.event.release.name }}
-            ${{ github.event.release.body }}
-            
-            Download: ${{ github.event.release.assets[0].browser_download_url }}
+        run: |
+          # Discord allows 2000 characters, so long release notes are shortened.
+          jq '.release
+            | ([.assets[] | select(.name | endswith(".exe"))][0].browser_download_url) as $exe
+            | ([.assets[] | select(.name | endswith(".zip"))][0].browser_download_url) as $zip
+            | (.body // "" | gsub("\r"; "")) as $notes
+            | {content: (
+                "# \(.name // .tag_name)\n"
+                + (if ($notes | length) > 1300 then $notes[:1300] + "..." else $notes end)
+                + "\n"
+                + (if $exe then "\nInstaller: <\($exe)>" else "" end)
+                + (if $zip then "\nManual download: <\($zip)>" else "" end)
+                + "\nRelease page: <\(.html_url)>")}' "$GITHUB_EVENT_PATH" > message.json
+          curl --fail-with-body --silent --show-error -H "Content-Type: application/json" -d @message.json "$DISCORD_WEBHOOK"
