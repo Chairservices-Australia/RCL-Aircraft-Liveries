@@ -4,7 +4,8 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - Download and extract the latest release folder titled **rcl-liveries-xxx** into your MSFS 2020 or MSFS 2024 Community Folder. Include the RCL_Rules.vmr in vPilot above the FSLTL Rules file.
 
 ## Requirements:
-- Nil presently, except the sim...
+- The sim
+- FSLTL Traffic Base, for the A388, BCS3 and DH8D
 
 ### Current Aircraft:
 - B38M VH-CS1
@@ -12,6 +13,9 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - B738 VH-CS3 (Covers B737, 738)
 - A359 VH-CS8 (Covers A35K)
 - B77W VH-8CS (Covers B77L, 772, 773)
+- A388 VH-9CS
+- BCS3 VH-C8S
+- DH8D VH-C1S
 
 ### Planned Aircraft:
 - A20N VH-CS6
@@ -19,7 +23,6 @@ Welcome to the official RCL Package File for MSFS 2020 & 2024!
 - A21N VH-1CS
 - A332 VH-2CS
 - A359 VH-3CS
-- A388 VH-9CS
 - B463 VH-5CS
 - C152 VH-CS4
 - C172 VH-CS5
