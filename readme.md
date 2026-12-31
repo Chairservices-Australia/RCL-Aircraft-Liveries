@@ -1,6 +1,9 @@
 Welcome to the official RCL Package File for MSFS 2020 & 2024!
 
 ## Installation Instructions
+**Easiest:** close the sim and vPilot, then run **RCL-Liveries-Installer.exe** from the latest release. It installs or updates the liveries and adds RCL_Rules.vmr to vPilot. Run it again any time to check for an update.
+
+**By hand:**
 - Download and extract the latest release folder titled **rcl-liveries-xxx** into your MSFS 2020 or MSFS 2024 Community Folder. Include the RCL_Rules.vmr in vPilot above the FSLTL Rules file.
 
 ## Requirements:
